@@ -1,7 +1,8 @@
-﻿# Crime Intelligence & Analytics Platform
+# Crime Intelligence & Analytics Platform
 
-[![License](https://img.shields.io/github/license/harisaravananm/datathon2k26?style=for-the-badge)](https://github.com/harisaravananm/datathon2k26/blob/main/LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/harisaravananm/datathon2k26?style=for-the-badge)](https://github.com/harisaravananm/datathon2k26/commits/main)
+<!-- tech-version-badges -->
+![JavaScript ES2022](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![Python 3.x](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Analytics Dashboards](https://img.shields.io/badge/Analytics-Dashboards-1E88E5?style=for-the-badge) ![ML Insights](https://img.shields.io/badge/ML-Insights-6A1B9A?style=for-the-badge)
+<!-- /tech-version-badges -->
 
 An AI-powered crime intelligence platform for Karnataka State Police, designed to support evidence-based analysis through dashboards, mapping, relationship analysis, anomaly detection, and predictive insights.
 
